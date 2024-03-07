@@ -32,7 +32,7 @@ Each of these YAML entries are used for:
 - `title` -> Title of the entry
 - `description` -> Description of the entry, this will appear on SEO and websites that allow embeding content.
 - `link` -> link to the resource at hand.
-- `date` -> date that the entry was made/updated.
+- `date` -> date that the entry was made/updated. As per format: `year-month-day hour:minute:second`
 - `tags` -> A list of all the tags that this entry has.
 - `authors` -> A list of all the authors that are involved with this entry.
 
