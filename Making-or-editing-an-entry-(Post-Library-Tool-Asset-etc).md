@@ -8,7 +8,7 @@ All of the websites entries are stored in `/src/c/`<br>
 ## How does one make or edit an entry?
 With the exception of Posts and Authors, each entry is put into a folder for easy navigation of each authors library. And within each folder will one or many markdown files. For Posts, it is all just markdown files with a very specific name tied to what the post is about. And for Authors, it is based on the authors name. (i.e. `tabularelf.md`). Once you have the repository forked and cloned by your preferred git client, you can open or create a new `.md` file with your preferred text editor of choice.
 
-As mentioned above, each page is made up of YAML and markdown. 
+As mentioned above, each page is made up of YAML and markdown. Here's an example with how the library posts are setup.
 ```
 ---
 title: CoolThing
