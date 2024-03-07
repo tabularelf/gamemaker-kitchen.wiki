@@ -26,7 +26,15 @@ This is a **very** cool thing! It does all the cool things!
 ```
 
 The YAML field is determined between the three dashes on the top and bottom `---`.
-Tags and authors are setup as a list of entries (for JSON and other similar formats, you may also know them as arrays)
+Tags and authors are setup as a list of entries (for JSON and other similar formats, you may also know them as arrays). 
+
+Each of these YAML entries are used for:
+- `title` -> Title of the entry
+- `description` -> Description of the entry, this will appear on SEO and websites that allow embeding content.
+- `link` -> link to the resource at hand.
+- `date` -> date that the entry was made/updated.
+- `tags` A list of all the tags that this entry has.
+- `authors` A list of all the authors that are involved with this entry.
 
 Everything in the YAML example above we need at minimal. You are also free to define the following tags in YAML:
 - `logo` -> link to image
