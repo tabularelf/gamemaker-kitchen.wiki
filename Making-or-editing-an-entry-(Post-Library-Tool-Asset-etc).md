@@ -33,8 +33,8 @@ Each of these YAML entries are used for:
 - `description` -> Description of the entry, this will appear on SEO and websites that allow embeding content.
 - `link` -> link to the resource at hand.
 - `date` -> date that the entry was made/updated.
-- `tags` A list of all the tags that this entry has.
-- `authors` A list of all the authors that are involved with this entry.
+- `tags` -> A list of all the tags that this entry has.
+- `authors` -> A list of all the authors that are involved with this entry.
 
 Everything in the YAML example above we need at minimal. You are also free to define the following tags in YAML:
 - `logo` -> link to image
