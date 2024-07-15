@@ -1,7 +1,7 @@
 Each and every pages contents is made out of a combination of YAML and markdown. Making or editing an entry is pretty straight forward for the most part. You'll just need git (I recommend Github Desktop), a text editor of your choice (vscode or even notepad++ will do) and some knowledge on YAML + markdown. (Which if you're unfamiliar with, that's OK. I'll provide some examples down below for YAML and a link to markdown.)
 
 # Where are the entries stored?
-All of the websites entries are stored in `/src/c/`<br>
+All of the websites entries are stored in `/src/`<br>
 <img width="208" alt="Code_2024-03-08_05-36-54" src="https://github.com/tabularelf/gamemaker-kitchen/assets/26135221/98604951-48d2-441e-9a1f-ba87f17ad666">
 
 
