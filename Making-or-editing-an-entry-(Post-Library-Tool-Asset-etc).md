@@ -2,8 +2,6 @@ Each and every pages contents is made out of a combination of YAML and markdown.
 
 # Where are the entries stored?
 All of the websites entries are stored in `/src/`<br>
-<img width="208" alt="Code_2024-03-08_05-36-54" src="https://github.com/tabularelf/gamemaker-kitchen/assets/26135221/98604951-48d2-441e-9a1f-ba87f17ad666">
-
 
 # How does one make or edit an entry?
 With the exception of Posts and Authors, each entry is put into a folder for easy navigation of each authors library. And within each folder will one or many markdown files. For Posts, it is all just markdown files with a very specific name tied to what the post is about. And for Authors, it is based on the authors name (i.e. `tabularelf.md`. Author files are completely optional). Once you have the repository forked and cloned by your preferred git client, you can open or create a new `.md` file with your preferred text editor of choice.
